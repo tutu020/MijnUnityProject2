@@ -1,5 +1,3 @@
-Deze opdracht was bedoeld om een eenvoudige game te maken in Unity waarin basismechanieken zoals physics, collisions en scoretracking worden toegepast. Ik heb gekozen om een Peggle-achtige game te maken waarin de speler ballen lanceert om punten te scoren door objecten te raken.
-
 ## Functionaliteiten
 
 - Ballen worden gelanceerd met een klik
